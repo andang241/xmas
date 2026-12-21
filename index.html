@@ -4,7 +4,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Một lời hẹn đêm Noel</title>
 <link rel="preload" href="village.webp" as="image">
-<link rel="stylesheet" href="style.css?v=e5e3e82">
+<link rel="stylesheet" href="style.css?v=6b704222">
 <body>
 <div id="sky" aria-hidden="true"></div>
 <button id="music" aria-label="Bật nhạc" aria-pressed="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 4L21 2V17H18V7L11 8V19H8Z"/><ellipse cx="7" cy="19" rx="4" ry="3"/><ellipse cx="17" cy="17" rx="4" ry="3"/><line x1="2" y1="2" x2="22" y2="22" stroke="currentColor" stroke-width="2"/></svg></button>
@@ -80,7 +80,14 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
 </section>
 <form hidden method="post" action="https://formspree.io/f/mppryjek">
 <h1>Dạ, khi nào thì<br>mình đi nhỉ? &lt;3</h1>
-<div class="fields"><label>Ngày hẹn<input type="date" name="ngay_hen" required></label><label>Giờ đón<input type="time" name="gio_don" required value="19:00"></label></div>
+<div class="fields">
+  <label>Ngày hẹn
+    <span class="picker"><input type="date" name="ngay_hen" required></span>
+  </label>
+  <label>Giờ đón
+    <span class="picker"><input type="time" name="gio_don" required value="19:00"></span>
+  </label>
+</div>
 <p id="sendStatus" role="status"></p>
 <nav><button type="button" id="back">Quay lại</button><button class="primary">Chốt lịch hẹn</button></nav>
 </form>
