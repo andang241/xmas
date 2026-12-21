@@ -115,7 +115,6 @@ nav .primary{background:linear-gradient(#cd3342,#af162d);box-shadow:0 3px #86112
  #pair{margin-top:17px}
  h1{font-size:clamp(26px,8.1vw,39px);letter-spacing:-.7px}
  nav button,nav .primary{padding-inline:7px}
- #final nav .primary{width:60%}
  .fields{flex-wrap:wrap}
  label{min-width:110px}
  #hint{font-size:12px;bottom:24px}

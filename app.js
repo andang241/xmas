@@ -210,15 +210,9 @@ booking.onsubmit=async e=>{
   submitButton.textContent='Chốt lịch hẹn'
  }
  $('#result').textContent=time.value+'  ·  '+when.toLocaleDateString('vi-VN',{day:'2-digit',month:'2-digit',year:'numeric'})
- $('#copy').textContent='Sao chép lời hẹn'
  show(2)
  revealTimer=setTimeout(reveal,3000)
  celebrate()
-}
-$('#copy').onclick=async()=>{
- const message='Mình có hẹn rồi! Anh đón em lúc '+time.value+' ngày '+new Date(day.value+'T'+time.value).toLocaleDateString('vi-VN')+' nhé ❤️'
- try{await navigator.clipboard.writeText(message);$('#copy').textContent='Đã sao chép!'}
- catch{window.prompt('Sao chép lời hẹn', message)}
 }
 let audio,timer
 const music=$('#music')
