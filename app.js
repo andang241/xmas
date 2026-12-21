@@ -174,10 +174,9 @@ noBtn.onclick=dodge
 const booking=$('form')
 const submitButton=booking.querySelector('.primary')
 const sendStatus=$('#sendStatus')
-const instructions=sendStatus.textContent
 function resetStatus(){
  time.setCustomValidity('')
- sendStatus.textContent=instructions
+ sendStatus.textContent=""
  sendStatus.classList.remove('error')
 }
 day.oninput=time.oninput=resetStatus
