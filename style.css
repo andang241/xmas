@@ -46,7 +46,7 @@ nav button,nav .primary{font-size:14px;min-width:0;padding:0 15px;min-height:49p
 nav button{width:38%}
 nav .primary{width:54%}
 #no.run{width:106px}
-.fields{gap:6px}input{font-size:14px}
+
 }
 @media(max-height:700px){#pair{width:235px;margin-top:6px}main{padding-block:22px}h1{font-size:31px}p{margin-bottom:16px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
@@ -115,8 +115,11 @@ nav .primary{background:linear-gradient(#cd3342,#af162d);box-shadow:0 3px #86112
  #pair{margin-top:17px}
  h1{font-size:clamp(26px,8.1vw,39px);letter-spacing:-.7px}
  nav button,nav .primary{padding-inline:7px}
- .fields{flex-wrap:wrap}
- label{min-width:110px}
+}
+@media(max-width:600px), (max-width:960px) and (pointer:coarse){
+ .fields{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin:18px 0 22px}
+ .fields input{box-sizing:border-box;max-width:100%;padding:8px 12px;font-size:16px}
+ .fields input::-webkit-date-and-time-value{text-align:left}
  #hint{font-size:12px;bottom:24px}
 }
 @media(max-height:740px){
@@ -206,11 +209,6 @@ main>section:first-of-type p{font-size:clamp(17px,4.6vw,21px)}
  57%{transform:translateY(-17svh) scale(.55) rotate(-3deg)}
  87%{transform:translateY(1svh) scale(1.015)}
  100%{transform:none}
-}
-.tabby-eyes{transform-box:fill-box;transform-origin:center;animation:tabbyBlink var(--flight) both}
-@keyframes tabbyBlink{
- 0%,90%,97%,100%{transform:scaleY(1)}
- 93%,94%{transform:scaleY(.13)}
 }
 #sendStatus:empty{display:none}
 #sendStatus{font-size:14px;color:#245d4b;margin:-7px 0 16px;line-height:1.45}

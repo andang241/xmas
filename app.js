@@ -336,7 +336,7 @@ function flyLetter(){
  const frames=flightFrames(seconds)
  // Share a start time with the flap and card, even after a slow page load.
  const introAnimations=document.getAnimations().filter(a=>
-  ['release','openLid','innerLid','unfold','tabbyBlink'].includes(a.animationName))
+  ['release','openLid','innerLid','unfold'].includes(a.animationName))
  const clock=document.timeline.currentTime
  if(clock!=null)introAnimations.forEach(a=>a.startTime=clock)
  for(const part of document.querySelectorAll('.mail')){
