@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Một lời hẹn đêm Noel</title>
+<link rel="preload" href="village.webp" as="image">
+<link rel="stylesheet" href="style.css">
+<body>
+<div id="sky" aria-hidden="true"></div>
+<button id="music" aria-label="Bật nhạc" aria-pressed="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 4L21 2V17H18V7L11 8V19H8Z"/><ellipse cx="7" cy="19" rx="4" ry="3"/><ellipse cx="17" cy="17" rx="4" ry="3"/><line x1="2" y1="2" x2="22" y2="22" stroke="currentColor" stroke-width="2"/></svg></button>
+<div id="question" role="status" hidden><div class="phrase">Dạ, khi nào thì<br>mình đi nhỉ? &lt;3</div></div>
+<script>
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  document.body.classList.add('delivering')
+  setTimeout(() => {
+    if (document.body.classList.contains("delivering")) {
+      document.body.classList.remove("delivering")
+      document.querySelector("main")?.removeAttribute("inert")
+    }
+  }, 8000)
+}
+</script>
+<div class="mail lining" aria-hidden="true"><div class="lid inside"></div></div>
+<div class="mail pocket" aria-hidden="true">
+  <svg viewBox="0 0 480 306">
+    <path fill="#8a5c2e" opacity=".13" d="M0 0L240 170 480 0V306L240 120 0 306Z"/>
+    <path fill="none" stroke="#b59972" opacity=".7" d="M0 306L240 120 480 306"/>
+  </svg>
+</div>
+<div class="mail cover" aria-hidden="true">
+  <div class="lid outside">
+    <div class="flap"></div>
+    <svg viewBox="0 0 480 192">
+      <defs>
+        <linearGradient id="gilt" x2=".85" y2="1">
+          <stop stop-color="#895322"/><stop offset=".28" stop-color="#ffe5a4"/>
+          <stop offset=".58" stop-color="#bd8037"/><stop offset=".8" stop-color="#f9d690"/><stop offset="1" stop-color="#96612b"/>
+        </linearGradient>
+        <linearGradient id="wax" x2=".4" y2="1">
+          <stop stop-color="#ff9181"/><stop offset=".14" stop-color="#c13237"/>
+          <stop offset=".45" stop-color="#941325"/><stop offset=".8" stop-color="#bd2931"/><stop offset="1" stop-color="#6c0d20"/>
+        </linearGradient>
+        <path id="branch" d="M0-17V0M-4-14L0-10 4-14M-6-10L0-5 6-10"/>
+      </defs>
+      <path d="M8 4L240 176 472 4" fill="none" stroke="url(#gilt)" stroke-width="1.7"/>
+      <!-- A small tabby hiding behind the seal -->
+      <g transform="translate(240 112)" stroke="#75402e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <path fill="#36755e" d="M-30 18Q-41 24-32 35Q-8 47 32 35Q41 23 30 18Z"/>
+        <path stroke="#f6db95" stroke-width="4" d="M-25 25l-3 8m14-5-2 9m16-7v9m14-11 2 9m10-12 3 8"/>
+        <path fill="#ffc983" d="M-39-8Q-43-45-35-43Q-29-44-16-29Q0-34 16-29Q30-44 36-43Q43-42 39-8C55 42-55 42-39-8Z"/>
+        <g stroke="none">
+          <path fill="#ef9991" d="M-34-16L-34-35-22-24ZM34-16L34-35 22-24Z"/>
+          <path fill="#db874b" d="M-13-29q4 21 7-1M-4-30q4 30 8 0M6-30q3 22 7 1M-39-6q16 4-1 6M40 0Q22-2 39-6"/>
+          <ellipse fill="#fff6df" cy="12" rx="21" ry="14"/>
+          <g fill="#f38c80"><ellipse cx="-26" cy="8" rx="8" ry="5"/><ellipse cx="26" cy="8" rx="8" ry="5"/></g>
+          <g class="tabby-eyes" fill="#492b25">
+            <ellipse cx="-17" cy="-2" rx="4.8" ry="6"/><ellipse cx="17" cy="-2" rx="4.8" ry="6"/>
+            <circle cx="-18.5" cy="-4" r="1.7" fill="white"/><circle cx="15.5" cy="-4" r="1.7" fill="white"/>
+          </g>
+        </g>
+        <path fill="#b76054" stroke="none" d="M-5 4Q0 1 5 4Q0 12-5 4"/>
+        <path fill="none" d="M-8 10Q-4 15 0 8Q4 15 8 10M-34 6l-12-2m12 7-11 3M34 6l12-2m-12 7 11 3"/>
+        <path fill="#d39937" stroke="none" d="M-63-30q1 10 8 11-7 1-8 11-1-10-8-11 7-1 8-11M57-42q1 8 7 9-6 1-7 9-1-8-7-9 6-1 7-9"/>
+      </g>
+      <g transform="translate(240 175) scale(1.12)">
+        <path fill="url(#wax)" d="M-3-32Q10-34 17-26Q29-23 30-11Q37 0 30 12Q27 24 16 27Q6 36-7 31Q-20 32-26 20Q-36 12-32-3Q-34-16-22-23Q-16-33-3-32Z"/>
+        <circle r="25" fill="url(#wax)" stroke="#730f22" stroke-width="1.5"/>
+        <circle r="23" fill="none" stroke="#ef8071"/>
+        <g stroke="#ffe3a0" stroke-width="2" stroke-linecap="round" fill="none">
+          <use href="#branch"/><use href="#branch" transform="rotate(60)"/>
+          <use href="#branch" transform="rotate(120)"/><use href="#branch" transform="rotate(180)"/>
+          <use href="#branch" transform="rotate(240)"/><use href="#branch" transform="rotate(300)"/>
+        </g>
+      </g>
+      <g fill="#fff2d8" stroke="#81472d" stroke-width="2" stroke-linecap="round">
+        <path id="kittenPaw" d="M205 148C205 132 228 132 228 148C228 163 205 163 205 148ZM213 158v-5m7 5v-5"/>
+        <use href="#kittenPaw" x="47"/>
+      </g>
+    </svg>
+  </div>
+</div>
+<main>
+<div class="sprigs" aria-hidden="true"></div>
+<button id="pair" aria-label="Chạm vào đôi mèo">
+<img src="cats.webp" alt="Hai chú mèo quàng khăn, tựa đầu vào nhau giữa tuyết" width="980" height="653">
+</button>
+<section>
+<h1>Noel này, mình đi chơi nhé?</h1>
+<p>Merry christmas</p>
+<nav><button class="primary" id="yes">Đi chứ <svg width="19" height="16" viewBox="0 0 10 8" fill="currentColor"><path d="M1 0h3v1h2V0h3v1h1v3H9v1H8v1H7v1H6v1H4V7H3V6H2V5H1V4H0V1h1z"/></svg></button><button id="no">Không</button>
+<span id="reaction" aria-hidden="true" hidden>
+<svg viewBox="0 0 100 84" fill="none" stroke="#572e28" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+ <path fill="var(--fur)" d="M14 39 Q10 12 16 9 Q20 6 38 22 Q50 19 62 22 Q80 5 85 10 Q90 15 86 39 Q99 77 51 78 Q0 77 14 39Z"/>
+ <path fill="#ffac9e" stroke="none" d="M20 32L19 17L31 26ZM69 26L81 17L80 32Z"/>
+ <path stroke="var(--stripe)" stroke-width="5" d="M43 25l1 6m6-7v10m7-9-1 6M15 46l7 2m-7 6 6 1m64-9-7 2m7 6-6 1"/>
+ <path stroke="#ff9993" stroke-width="6" d="M26 57h7m34 0h7"/>
+ <path d="M5 53l11 2M6 64l10-3m79-8-11 2m10 9-10-3"/>
+ <g id="face"></g>
+ <path stroke="white" stroke-width="7" d="M81 4q2 7-5 8m20-5q-7-1-8 6m-12 7q7-1 8 6m12-4q-7-1-7-5"/>
+ <path stroke="#dc3436" stroke-width="4" d="M81 4q2 7-5 8m20-5q-7-1-8 6m-12 7q7-1 8 6m12-4q-7-1-7-5"/>
+</svg>
+</span></nav>
+</section>
+<form hidden method="post" action="https://formspree.io/f/mppryjek">
+<h1>Dạ, khi nào thì<br>mình đi nhỉ? &lt;3</h1>
+<div class="fields"><label>Ngày hẹn<input type="date" name="ngay_hen" required></label><label>Giờ đón<input type="time" name="gio_don" required value="19:00"></label></div>
+<p id="sendStatus" role="status">Chốt lịch để gửi ngày giờ cho anh nhé!</p>
+<nav><button type="button" id="back">Quay lại</button><button class="primary">Chốt lịch hẹn</button></nav>
+</form>
+<section hidden id="final">
+<h1>Mình có hẹn rồi!</h1>
+<strong id="result"></strong>
+<nav><button id="edit">Đổi lịch</button><button class="primary" id="copy">Sao chép lời hẹn</button></nav>
+<button id="replay" hidden>Xem lại quả cầu tuyết ✦</button>
+</section>
+<div id="hint" aria-live="polite"></div><footer aria-label="Bước 1 trên 3"><i class="on"></i><i></i><i></i></footer>
+</main>
+<div id="surprise" hidden>
+  <button id="globe" aria-label="Lắc quả cầu tuyết" type="button">
+    <span class="glass">
+      <span class="wish">Hẹn gặp em nhé!</span>
+      <img src="cats.webp" alt="">
+      <span class="drift" aria-hidden="true"></span>
+    </span>
+    <span class="stand"><span id="engraving"></span></span>
+  </button>
+  <button id="returnSchedule">← Quay lại lịch hẹn</button>
+</div>
+
+<canvas id="party" aria-hidden="true" hidden></canvas>
+<script src="party.js"></script>
+<script src="app.js"></script>
+</body></html>
